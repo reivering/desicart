@@ -1,0 +1,8 @@
+node_modules
+.next
+next-env.d.ts
+*.tsbuildinfo
+.env
+# database, uploaded media and customers' reference pictures
+/data
+.DS_Store
