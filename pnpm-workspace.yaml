@@ -1,0 +1,4 @@
+allowBuilds:
+  sharp: true
+  esbuild: true
+  '@parcel/watcher': false
